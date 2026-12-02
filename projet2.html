@@ -1,0 +1,484 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ISET Stage Guide</title>
+
+    <link rel="stylesheet" href="projet2.css">
+</head>
+
+<body>
+
+    
+    <header>
+        <div class="logo">Stage<span>Guide.</span></div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#missions">My Journey</a>
+            <a href="#companies">Companies</a>
+            <a href="#cv">CV & Advice</a>
+        </nav>
+
+        <a href="#companies" class="nav-button">Find a Company</a>
+    </header>
+
+
+    
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="small-title">YOUR FIRST INTERNSHIP STARTS HERE</p>
+
+            <h1>
+                Your first stage.<br>
+                Your <span>next chapter.</span>
+            </h1>
+
+            <p class="hero-description">
+                Finding your first internship can be difficult.
+                We make it easier with useful advice, company suggestions
+                and simple tools to help you get started.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#companies" class="main-button">
+                    Explore Companies
+                </a>
+
+                <a href="#missions" class="second-button">
+                    Start My Journey
+                </a>
+            </div>
+
+            <div class="hero-info">
+                <div>
+                    <h3>50+</h3>
+                    <p>Companies to explore</p>
+                </div>
+
+                <div>
+                    <h3>3</h3>
+                    <p>Preparation missions</p>
+                </div>
+
+                <div>
+                    <h3>1</h3>
+                    <p>First opportunity</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+            <div class="image-decoration"></div>
+
+            <div class="hero-card">
+                <p class="card-label">YOUR NEXT STEP</p>
+                <h2>Dream it.<br>Prepare it.<br>Get there.</h2>
+                <p>Small steps can open big doors.</p>
+            </div>
+
+            <div class="floating-note">
+                <span>✦</span>
+                Your future begins now
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- INTRODUCTION -->
+    <section class="intro">
+
+        <p class="small-title">A LITTLE HELP GOES A LONG WAY</p>
+
+        <h2>Internship preparation, made easier.</h2>
+
+        <p>
+            Whether you need to prepare your CV, find a company
+            or write your first internship email, this guide
+            gives you a place to start.
+        </p>
+
+    </section>
+
+
+    <!-- MISSIONS -->
+    <section class="missions section" id="missions">
+
+        <div class="section-heading">
+            <div>
+                <p class="small-title">YOUR PERSONAL CHECKLIST</p>
+                <h2>Let's prepare your journey.</h2>
+            </div>
+
+            <p>Complete each step at your own pace.</p>
+        </div>
+
+
+        <div class="progress-container">
+
+            <div class="progress-top">
+                <h3>Your progress</h3>
+                <p id="progressText">0 / 3 missions completed</p>
+            </div>
+
+            <div class="progress-background">
+                <div id="progressBar"></div>
+            </div>
+
+        </div>
+
+
+        <div class="mission-grid">
+
+            <div class="mission-card">
+
+                <div class="mission-number">01</div>
+
+                <p class="mission-tag">FIRST STEP</p>
+
+                <h3>Prepare your CV</h3>
+
+                <p>
+                    Create a clear and simple CV
+                    that presents your education,
+                    skills and projects.
+                </p>
+
+                <a href="#cv" class="mission-link">
+                    CV advice →
+                </a>
+
+                <button onclick="completeMission(0)">
+                    Mark as completed
+                </button>
+
+            </div>
+
+
+            <div class="mission-card">
+
+                <div class="mission-number">02</div>
+
+                <p class="mission-tag">DISCOVER</p>
+
+                <h3>Find a company</h3>
+
+                <p>
+                    Explore companies according
+                    to your specialty and discover
+                    possible internship contacts.
+                </p>
+
+                <a href="#companies" class="mission-link">
+                    Explore companies →
+                </a>
+
+                <button onclick="completeMission(1)">
+                    Mark as completed
+                </button>
+
+            </div>
+
+
+            <div class="mission-card">
+
+                <div class="mission-number">03</div>
+
+                <p class="mission-tag">TAKE ACTION</p>
+
+                <h3>Contact companies</h3>
+
+                <p>
+                    Prepare your application email
+                    and contact companies about
+                    internship opportunities.
+                </p>
+
+                <a href="#cv" class="mission-link">
+                    Email advice →
+                </a>
+
+                <button onclick="completeMission(2)">
+                    Mark as completed
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="company-section section" id="companies">
+
+        <div class="section-heading">
+            <div>
+                <p class="small-title">YOUR NEXT OPPORTUNITY</p>
+                <h2>Find your company.</h2>
+            </div>
+
+            <p>Choose your specialty and discover companies.</p>
+        </div>
+
+
+        <div class="finder-box">
+
+            <div class="finder-text">
+                <h3>What is your specialty?</h3>
+
+                <p>
+                    Select your field to see companies
+                    that may match your studies.
+                </p>
+            </div>
+
+
+            <div class="finder-controls">
+
+                <select id="specialty">
+
+                    <option value="">Choose your specialty</option>
+
+                    <option value="Développement">
+                        Development
+                    </option>
+
+                    <option value="Réseaux">
+                        Networks
+                    </option>
+
+                    <option value="Informatique">
+                        IT
+                    </option>
+
+                    <option value="Électronique">
+                        Electronics
+                    </option>
+
+                </select>
+
+                <button onclick="findCompanies()">
+                    Find Companies →
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div id="companyResults">
+
+            <div class="empty-results">
+                <div class="empty-icon">✧</div>
+
+                <h3>Your opportunities are waiting.</h3>
+
+                <p>
+                    Choose your specialty above
+                    to discover the company list.
+                </p>
+            </div>
+
+        </div>
+
+        <p class="company-note">
+            Note: These companies are research leads, not confirmed internship offers.
+            Verify their locations, contact details and current opportunities
+            through official company channels.
+        </p>
+
+    </section>
+
+
+    <section class="advice-section section" id="cv">
+
+        <div class="section-heading">
+            <div>
+                <p class="small-title">BE READY</p>
+                <h2>Before you send your application.</h2>
+            </div>
+        </div>
+
+
+        <div class="advice-grid">
+
+            <div class="advice-card">
+
+                <div class="advice-icon">✦</div>
+
+                <h3>Your CV</h3>
+
+                <p>
+                    Include your contact information,
+                    education, technical skills,
+                    projects and languages.
+                </p>
+
+                <ul>
+                    <li>Use a simple design.</li>
+                    <li>Check spelling mistakes.</li>
+                    <li>Keep information clear.</li>
+                </ul>
+
+            </div>
+
+
+            <div class="advice-card">
+
+                <div class="advice-icon">✉</div>
+
+                <h3>Your application email</h3>
+
+                <p>
+                    Write a short and professional
+                    email when contacting a company.
+                </p>
+
+                <ul>
+                    <li>Introduce yourself.</li>
+                    <li>Explain your studies.</li>
+                    <li>Attach your CV.</li>
+                </ul>
+
+            </div>
+
+
+            <div class="advice-card">
+
+                <div class="advice-icon">♡</div>
+
+                <h3>Your interview</h3>
+
+                <p>
+                    Prepare to introduce yourself
+                    and explain why you are interested
+                    in the internship.
+                </p>
+
+                <ul>
+                    <li>Research the company.</li>
+                    <li>Prepare simple answers.</li>
+                    <li>Be polite and confident.</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+<!-- STAGE BUDDY CHATBOT -->
+
+<section class="chat-section" id="chatbot">
+
+    <div class="chat-intro">
+        <p class="small-title">NEED A LITTLE HELP?</p>
+
+        <h2>Meet Stage Buddy.</h2>
+
+        <p>
+            Have a question about your first internship?
+            Stage Buddy is here to help!
+        </p>
+    </div>
+
+    <div class="chat-box">
+
+        <div class="chat-header">
+            <div class="chat-avatar">S</div>
+
+            <div>
+                <h3>Stage Buddy</h3>
+                <p>Here to help you ✦</p>
+            </div>
+
+        </div>
+
+        <div class="chat-messages" id="chatMessages">
+
+            <div class="bot-message">
+                Hello! I'm Stage Buddy. What would you like
+                to know about your internship?
+            </div>
+
+        </div>
+
+        <div class="chat-questions">
+
+            <button onclick="sendQuestion('How do I prepare my CV?')">
+                Prepare my CV
+            </button>
+
+            <button onclick="sendQuestion('How do I find a company?')">
+                Find a company
+            </button>
+
+            <button onclick="sendQuestion('How do I write an email?')">
+                Write an email
+            </button>
+
+            <button onclick="sendQuestion('How do I prepare for an interview?')">
+                Interview tips
+            </button>
+
+        </div>
+
+        <div class="chat-input">
+
+            <input
+                type="text"
+                id="userMessage"
+                placeholder="Ask me something..."
+            >
+
+            <button onclick="sendMessage()">Send</button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+    <footer>
+
+        <div class="footer-content">
+
+            <div>
+                <div class="logo">Stage<span>Guide.</span></div>
+
+                <p>
+                    Helping students take their first step
+                    towards professional experience.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#missions">My Journey</a>
+                <a href="#companies">Companies</a>
+                <a href="#cv">Advice</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 ISET Stage Guide. Student project.
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
